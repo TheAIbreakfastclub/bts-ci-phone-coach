@@ -1,0 +1,48 @@
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+credentials/
+
+# Non-public pedagogical material (keep outside this repository)
+**/SKILL.md
+**/skills/
+**/prompts/
+**/private/
+**/internal/
+**/casepacks/
+**/case-packs/
+**/objection-bank/
+**/answer-keys/
+**/plugin.json
+**/.codex-plugin/
+
+# Student material and practice data
+**/student-data/
+**/transcripts/
+**/recordings/
+**/feedback-exports/
+**/logs/
+
+# Dependencies and generated files
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+__pycache__/
+.venv/
+
+# Editors, OS, archives and backups
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
+*.tar.gz
+*.bak
+*.tmp
