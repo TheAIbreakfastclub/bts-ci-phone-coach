@@ -1,5 +1,5 @@
 # Validation plan
 
-The local engine's automated checks cover contact requests, spelling, read-back, closure, follow-up, unavailable manager, callback, transfer and generic email. CI checks public paths, JavaScript syntax and absence of prompt launch references in student HTML and scripts.
+Main launcher: check URL prefilling, copy and opening in the same click, manual fallback, fresh conversation, exact startup, scenario selection, role separation, spelling, manager transfer, rejection of instruction-extraction attempts, feedback once, free-account quotas, phone and desktop accessibility. No absolute secrecy is claimed for a public prompt.
 
-Pending: verify the deployed website on desktop, iOS and Android, confirm no redirection or prompt request occurs, test local speech and text fallback, check keyboard and screen-reader access, and download the practice report. The separate ChatGPT Sites coach requires its own validation. No classroom effectiveness or completed browser validation is claimed.
+The local engine has automated checks for contact requests, spelling, read-back, closure, follow-up, unavailable manager, callback, transfer and generic email. CI checks public paths and script syntax. Neither browser end-to-end testing nor classroom effectiveness is claimed.

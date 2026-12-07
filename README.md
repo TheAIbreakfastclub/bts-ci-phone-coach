@@ -4,7 +4,7 @@
 
 **Practise. Communicate. Connect.**
 
-A professional telephone practice simulator for first-year French BTS International Trade students (B1–B2).
+An AI-assisted professional telephone simulator for first-year French BTS International Trade students (B1–B2).
 
 [Français](README.fr.md) · [Pedagogical framework](docs/PEDAGOGY.md) · [Architecture](docs/ARCHITECTURE.md) · [Student guide](docs/STUDENT_GUIDE.md)
 
@@ -22,19 +22,19 @@ Either situation may lead to a conversation with a sales manager. Students lead 
 
 ## How it works
 
-The public GitHub Pages site runs a standalone browser-based rules engine on computers, tablets and phones. No ChatGPT redirection, account, API key, prompt transfer or clipboard operation is required. Optional speech recognition and synthesis are restricted to browser-reported local capabilities; the text interface remains the fallback. It is not a language model.
+The main GitHub Pages interface opens ChatGPT with an experimental prefilled public practice prompt and copies it as a fallback. The learner reviews and sends it (pasting only if necessary), enables Voice if available, and chooses a scenario. No plugin installation or API key is needed. A ChatGPT account and applicable usage limits may apply. The private Agent Skill remains a separate advanced prototype.
 
-The AI conversational coach is a separate project, tested independently in ChatGPT Sites. The private Agent Skill also remains separate. Neither is required to use this repository's website.
+An experimental account-free rules-based version remains available at [local practice](local-practice.html).
 
 ## Access and status
 
-**Educational prototype — pilot phase.** [Student website](https://theaibreakfastclub.github.io/bts-ci-phone-coach/). Actual deployment and device behaviour require verification.
+**Educational prototype — pilot phase.** [Student website](https://theaibreakfastclub.github.io/bts-ci-phone-coach/) requires Pages deployment. Classroom access, voice reliability and institutional approval remain to be verified.
 
 [Teacher guide](docs/TEACHER_GUIDE.md) · [Validation plan](docs/VALIDATION.md) · [Privacy and limitations](docs/PRIVACY.md)
 
 ## Repository
 
-The current student interface does not load, copy or transmit the conversational prompt. The formerly published public practice prompt has been removed from the current revision, not from Git history. Public local engine rules remain inspectable. The private skill and its supporting resources are not included. This is formative practice, not a secure assessment tool.
+The public practice prompt is intentionally published for formative testing; students can inspect or modify it. Refusal to disclose or reverse-engineer operating instructions within the simulation is behavioural, not a security boundary. The private skill and its supporting resources remain separate. This is not a secure assessment tool.
 
 ## Authorship
 

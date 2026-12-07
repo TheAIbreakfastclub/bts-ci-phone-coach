@@ -1,8 +1,31 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>BTS CI Phone Coach | Business English</title><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"></head>
-<body><header><img src="assets/logo.svg" alt="" width="44" height="44"><strong>BTS CI Phone Coach</strong><nav aria-label="Languages"><a href="#english">EN</a><a href="#francais" lang="fr">FR</a></nav></header><main>
-<section class="hero" id="english"><p class="eyebrow">BUSINESS ENGLISH · LOCAL PRACTICE</p><h1>Your next opportunity starts with a call.</h1><p>Practise professional telephone conversations for an international work placement.</p><p class="notice">Free, independent rules-based practice. No ChatGPT account needed. Type in English or use local speech features if supported. Use fictional information only.</p><a class="button" href="local-practice.html?v=2#scenarios">Start practising / S’entraîner →</a></section>
-<section><h2>Before you call</h2><p>Prepare your introduction, reason for calling, objective and closing. Use a fictional identity. Lead the exchange and check useful information. The simulator recognises common English phrases, not all natural language. Rephrase if necessary.</p></section>
-<section id="francais" lang="fr"><h2>Entraînement en anglais professionnel</h2><p>Choisis un scénario, saisis tes répliques en anglais et termine l'appel pour obtenir un bilan indicatif. La voix locale est facultative et dépend de ton navigateur. Aucune inscription nécessaire. Ne partage aucune donnée réelle. Le moteur à règles est consultable dans le dépôt et ne constitue pas un examen.</p><a class="button" href="#scenarios">Choisir un scénario</a></section>
-</main>
-<footer>BTS CI · Business English · S. Massol <a href="https://github.com/TheAIbreakfastclub/bts-ci-phone-coach">Project documentation</a></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>BTS CI Phone Coach | Business English</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="launch.mjs"></script>
+</head>
+<body>
+<header><img src="assets/logo.svg" alt="" width="44" height="44"><strong>BTS CI Phone Coach</strong><nav aria-label="Languages"><a href="#english">EN</a><a href="#francais" lang="fr">FR</a></nav></header>
+<main>
+<section class="hero" id="english">
+<p class="eyebrow">BUSINESS ENGLISH · AI PRACTICE PILOT</p>
+<h1>Your next opportunity starts with a call.</h1>
+<p>Practise authentic professional telephone conversations in English with ChatGPT.</p>
+<button class="button" id="launch" type="button" disabled>Start practising / S’entraîner ↗</button>
+<p id="launch-status" role="status" aria-live="polite">Preparing the practice instructions…</p>
+<ol class="steps"><li>In the new ChatGPT tab, send the prefilled instructions. If the box is empty, paste the copied instructions first.</li><li>Tap the Voice icon if available.</li><li>Say “Scenario 1” or “Scenario 2”.</li></ol>
+<p class="notice">Use a fictional identity. A ChatGPT account may be required; free voice usage is limited. Text practice is an alternative.</p>
+</section>
+<noscript><p class="notice">Automatic copying requires JavaScript. Use the manual launch below.</p></noscript>
+<section class="scenarios" aria-label="Practice scenarios"><article><h2>01 · First call</h2><p>Find the right contact for your application.</p></article><article><h2>02 · Follow-up call</h2><p>Ask about your application and agree on a next step.</p></article></section>
+<section><h2>Before you call</h2><p>Prepare your introduction, reason for calling, objective and closing (CROC). Either scenario may involve the manager. End the call politely and review your feedback. Keep your report for Moodle if your teacher requests it.</p></section>
+<section id="francais" lang="fr"><h2>Comment s'entraîner ?</h2><ol class="steps"><li>Clique sur « Start practising » pour ouvrir ChatGPT avec les consignes préremplies si cette fonction est disponible.</li><li>Envoie les consignes. Si la zone de saisie est vide, colle les consignes copiées automatiquement.</li><li>Active la voix si elle est disponible. Dis « Scenario 1 » ou « Scenario 2 ».</li></ol><p>Utilise uniquement une identité fictive. La voix peut être limitée sur un compte gratuit. L'entraînement écrit reste possible.</p><a class="button" href="#english">Commencer</a></section>
+<section><h2>Need another way to start?</h2><p>If prefilling, automatic copying or opening fails, <a href="practice-prompt.txt" target="_blank" rel="noopener">open the public practice instructions</a>, copy them manually, then <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">open ChatGPT</a> and start a new conversation.</p><p><a href="local-practice.html">Account-free text practice (experimental rules-based version)</a></p></section>
+</main><footer>BTS CI · Business English · S. Massol <a href="https://github.com/TheAIbreakfastclub/bts-ci-phone-coach">Project documentation</a></footer>
+</body></html>
