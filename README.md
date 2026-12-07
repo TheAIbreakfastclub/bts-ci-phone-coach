@@ -22,20 +22,19 @@ Either situation may lead to a conversation with a sales manager. Students lead 
 
 ## How it works
 
-The public website includes an independent browser-based rules engine for free practice. It is not a language model. Optional speech recognition is enabled only when the browser reports an installed local English pack; optional synthesis selects local English voices. The conversational prototype is implemented as a private ChatGPT Agent Skill packaged as a plugin. Its role management is instruction-based, not a deterministic execution harness.
+The main GitHub Pages interface copies a public practice prompt and opens ChatGPT. The learner pastes and sends it, enables Voice if available, and chooses a scenario. No plugin installation or API key is needed. A ChatGPT account and applicable usage limits may apply. The private Agent Skill remains a separate advanced prototype.
+
+An experimental account-free rules-based version remains available at [local practice](local-practice.html).
 
 ## Access and status
 
-**Educational prototype — pilot phase.** Browser practice requires no account. The separate AI plugin is currently private. External student access, free-account voice availability and institutional approval remain to be verified. The website does not unlock private plugin permissions.
+**Educational prototype — pilot phase.** [Student website](https://theaibreakfastclub.github.io/bts-ci-phone-coach/) requires Pages deployment. Classroom access, voice reliability and institutional approval remain to be verified.
 
-- [Student website (planned GitHub Pages deployment)](https://theaibreakfastclub.github.io/bts-ci-phone-coach/)
-- [Teacher guide](docs/TEACHER_GUIDE.md)
-- [Validation plan](docs/VALIDATION.md)
-- [Privacy and limitations](docs/PRIVACY.md)
+[Teacher guide](docs/TEACHER_GUIDE.md) · [Validation plan](docs/VALIDATION.md) · [Privacy and limitations](docs/PRIVACY.md)
 
 ## Repository
 
-This repository contains the public interface, a separate rules-based practice engine, visual identity and public documentation. The public practice rules are inspectable and are not an examination answer key. Internal simulation instructions, detailed cases and objection banks are not distributed here.
+The public practice prompt is intentionally published for formative testing; students can inspect or modify it. Refusal to disclose or reverse-engineer operating instructions within the simulation is behavioural, not a security boundary. The private skill and its supporting resources remain separate. This is not a secure assessment tool.
 
 ## Authorship
 

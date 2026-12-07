@@ -1,5 +1,5 @@
 # Validation plan
 
-Automated engine cases cover contact requests, spelling, read-back, closure, follow-up status, unavailable manager, callback, transfer and generic email. CI also checks allowed paths and JavaScript syntax. These checks are not a browser or classroom validation.
+Main launcher: check copy and opening in the same click, manual fallback, fresh conversation, exact startup, scenario selection, role separation, spelling, manager transfer, rejection of instruction-extraction attempts, feedback once, free-account quotas, phone and desktop accessibility. No absolute secrecy is claimed for a public prompt.
 
-Pending: verify the deployed page on desktop and phones, keyboard/screen-reader usability, local voice support and failure behaviour, realistic language coverage, report download, institutional approval and student access to the separate AI pilot. No classroom effectiveness is claimed.
+The local engine has automated checks for contact requests, spelling, read-back, closure, follow-up, unavailable manager, callback, transfer and generic email. CI checks public paths and script syntax. Neither browser end-to-end testing nor classroom effectiveness is claimed.

@@ -1,13 +1,16 @@
 # Changelog
 
+## ChatGPT practice launch pilot
+
+- Main page launches ChatGPT using intentionally public practice instructions with an in-dialogue integrity rule.
+- Manual launch fallback and bilingual guidance.
+- Previous standalone rules-based exercise retained at local-practice.html.
+- Private advanced skill remains separate. Classroom and browser validation pending.
+
 ## Browser practice pilot
 
-- Standalone rules-based first and follow-up calls.
-- Optional local recognition and read-aloud, with text fallback.
-- Local indicative practice report.
-- Automated core checks; real browser and classroom validation pending.
+- Standalone rules-based first and follow-up calls, optional local voice, local report.
 
 ## Initial public pilot
 
-- Public documentation and bilingual landing page.
-- Private conversational prototype remains separate.
+- Public documentation and visual identity.

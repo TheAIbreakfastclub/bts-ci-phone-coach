@@ -1,5 +1,7 @@
 # Architecture
 
-Public GitHub Pages loads a standalone JavaScript rules engine. State is held in memory; the report is generated as a local download. No external API or account is required. Recognition is optional and fails closed unless the browser explicitly reports an available local English pack and accepts processLocally. Synthesis selects only local English voices. Browser/device validation is pending.
+GitHub Pages → public practice instructions → new ChatGPT conversation → student activates voice → role-play → formative report.
 
-A separate private ChatGPT Agent Skill offers advanced AI role-play for authorised users. The public website does not unlock it. The public rules engine is not an LLM and does not implement the private skill or the previous TypeScript harness verbatim. It recognises common patterns and may misunderstand free-form utterances. Public rules are inspectable. Do not publish private cases or prompts.
+The static page fetches only its own prompt text, copies it on a user click and opens ChatGPT. It does not send messages automatically, activate voice, require an API key or grant access to the private plugin. Manual copying is a fallback. The public prompt is the single source for the launch and is inspectable. The private Agent Skill is not included.
+
+The separate account-free rules engine remains at local-practice.html, with optional local speech and indicative feedback. It is not an LLM. No public client-side implementation can provide absolute confidentiality.

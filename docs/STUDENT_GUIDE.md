@@ -1,3 +1,3 @@
 # Student guide
 
-Open the public page, choose First call or Follow-up call, and type English replies. If your browser supports local speech, select the microphone, check the transcript and send. Enable read-aloud if a local English voice is available. Use fictional information. End the call and download your indicative practice report. The rules engine may ask you to rephrase; it cannot judge all natural language. The separate advanced AI coach is restricted to authorised users.
+Click Start practising. In a new ChatGPT conversation, paste and send the copied instructions. Tap Voice if available, then say Scenario 1 or Scenario 2. Use a fictional identity. End your call politely, review your feedback and submit only a non-identifying report through the approved learning platform if asked. If copying fails use the manual launch. If ChatGPT or voice is unavailable, text practice is possible, including the experimental local rules-based page.
