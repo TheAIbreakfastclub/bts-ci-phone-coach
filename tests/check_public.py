@@ -24,6 +24,9 @@ assert 'href="local-practice.html"' in html
 assert "reverse engineer" in prompt
 assert "Begin now with the START message only." in prompt
 assert "fetch('./practice-prompt.txt'" in launcher
-assert "window.open('https://chatgpt.com/'" in launcher
+assert "new URL('https://chatgpt.com/')" in launcher
+assert "destination.searchParams.set('q', instructions)" in launcher
+assert "window.open(destination.href" in launcher
+assert "navigator.clipboard.writeText(instructions)" in launcher
 assert "SKILL.md" not in html
 print("Public allowlist and launcher checks passed.")

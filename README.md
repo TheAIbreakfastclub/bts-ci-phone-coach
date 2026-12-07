@@ -22,7 +22,7 @@ Either situation may lead to a conversation with a sales manager. Students lead 
 
 ## How it works
 
-The main GitHub Pages interface copies a public practice prompt and opens ChatGPT. The learner pastes and sends it, enables Voice if available, and chooses a scenario. No plugin installation or API key is needed. A ChatGPT account and applicable usage limits may apply. The private Agent Skill remains a separate advanced prototype.
+The main GitHub Pages interface opens ChatGPT with an experimental prefilled public practice prompt and copies it as a fallback. The learner reviews and sends it (pasting only if necessary), enables Voice if available, and chooses a scenario. No plugin installation or API key is needed. A ChatGPT account and applicable usage limits may apply. The private Agent Skill remains a separate advanced prototype.
 
 An experimental account-free rules-based version remains available at [local practice](local-practice.html).
 

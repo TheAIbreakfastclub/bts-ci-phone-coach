@@ -1,5 +1,10 @@
 # Changelog
 
+## Experimental direct launch
+
+- Try prefilled ChatGPT composer via encoded q parameter; preserve clipboard and manual fallback.
+- No automatic submission or voice activation. Device testing pending.
+
 ## ChatGPT practice launch pilot
 
 - Main page launches ChatGPT using intentionally public practice instructions with an in-dialogue integrity rule.

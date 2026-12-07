@@ -8,7 +8,7 @@ async function prepare() {
     instructions = (await response.text()).trim();
     if (!instructions.startsWith('BTS CI PHONE COACH') || instructions.length < 500) throw new Error('Invalid instructions');
     button.disabled = false;
-    status.textContent = 'Ready. One click copies the instructions and opens ChatGPT.';
+    status.textContent = 'Ready. One click opens ChatGPT with prefilled instructions when supported.';
   } catch {
     status.textContent = 'Automatic launch unavailable. Use the manual launch below.';
   }
@@ -34,11 +34,13 @@ button.addEventListener('click', () => {
       : Promise.resolve(legacyCopy(instructions));
   } catch { copy = Promise.resolve(false); }
   // Open synchronously from the click so it is eligible for popup permission.
-  window.open('https://chatgpt.com/', '_blank', 'noopener,noreferrer');
+  const destination = new URL('https://chatgpt.com/');
+  destination.searchParams.set('q', instructions);
+  window.open(destination.href, '_blank', 'noopener,noreferrer');
   copy.then(ok => {
     status.textContent = ok
-      ? 'Copied! Paste and send in a new ChatGPT conversation. If no tab opened, use the manual link below.'
-      : 'Copy was blocked. Return here and use the manual launch below.';
+      ? 'If the instructions appear in ChatGPT, just send them. If not, paste the copied instructions. If no tab opened, use the manual link below.'
+      : 'If ChatGPT prefilled the instructions, just send them. If not, use the manual launch below.';
   });
 });
 prepare();
