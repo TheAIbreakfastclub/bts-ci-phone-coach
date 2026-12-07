@@ -1,5 +1,3 @@
 # Student guide
 
-Click Start practising. In a new ChatGPT conversation, send the prefilled instructions. If the composer is empty, paste the copied instructions first. Tap Voice if available, then say Scenario 1 or Scenario 2. Use a fictional identity. End your call politely, review your feedback and submit only a non-identifying report through the approved learning platform if asked. If copying fails use the manual launch. If ChatGPT or voice is unavailable, text practice is possible, including the experimental local rules-based page.
-
-On mobile or touch devices, Start practising opens the local rules-based simulator instead. There is no prompt transfer to ChatGPT. Choose a scenario, type your reply or use supported local speech, then download your report.
+Open the student website and select Start practising. Choose First call or Follow-up call. Type your responses in English; optional local speech may be available depending on your device. Check any speech transcript before sending. Use a fictional identity. End the call, read your indicative feedback and download the report if requested by your teacher. No ChatGPT login or prompt is required. The rules engine recognises common phrases and cannot assess every natural-language response.

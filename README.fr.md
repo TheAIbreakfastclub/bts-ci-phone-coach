@@ -4,6 +4,8 @@
 
 Prototype pédagogique B1–B2 pour les étudiants de BTS Commerce International. Deux scénarios d'appels professionnels.
 
-Sur ordinateur non tactile compatible, la page principale ouvre ChatGPT avec les consignes publiques préremplies si la fonction est disponible et les copie en secours. L'étudiant les envoie (ou les colle si nécessaire) et active la voix si disponible. Un compte peut être nécessaire et des limites vocales s'appliquent. Sur téléphone, tablette, appareil tactile ou navigateur non identifié, la page propose uniquement le simulateur à règles autonome, sans chargement ni transmission du prompt par le lanceur. La voix locale dépend du navigateur. Le skill privé n'est pas publié. Les consignes publiques sont consultables et modifiables ; le refus de les révéler dans la simulation ne constitue pas une protection technique.
+Sur ordinateur, téléphone et tablette, la page propose le simulateur autonome à règles, sans compte ChatGPT, sans transfert du prompt et sans clé API. La voix locale dépend du navigateur. Le bilan indicatif est téléchargeable.
+
+Le coach conversationnel IA sur ChatGPT Sites et le skill privé restent indépendants. L'ancien prompt public est retiré de la version courante, mais reste accessible dans l'historique Git. Le moteur local est consultable et ne constitue pas un examen sécurisé.
 
 S. Massol · Business English · BTS CI

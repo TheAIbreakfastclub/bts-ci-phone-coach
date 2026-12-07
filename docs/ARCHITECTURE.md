@@ -1,9 +1,5 @@
 # Architecture
 
-GitHub Pages → public practice instructions → new ChatGPT conversation → student activates voice → role-play → formative report.
+The same local rules-based simulator serves desktop and mobile browsers. The page loads its own static assets and JavaScript. No device-based routing, ChatGPT redirect, prompt URL or clipboard transfer is used. Practice state remains in memory; the report is generated as a local download. Local speech is optional and requires browser-reported support for local English recognition and synthesis. No remote speech fallback is provided.
 
-The static page fetches only its own prompt text, copies it on a user click and opens ChatGPT with the public prompt in the encoded q URL parameter. Prefilling is experimental and may fail, notably after sign-in or on some mobile clients. It does not send messages automatically, activate voice, require an API key or grant access to the private plugin. Manual copying is a fallback. The public prompt is the single source for the launch and is inspectable. The private Agent Skill is not included.
-
-The separate account-free rules engine remains at local-practice.html, with optional local speech and indicative feedback. It is not an LLM. No public client-side implementation can provide absolute confidentiality.
-
-Device routing is conservative: the ChatGPT launcher is enabled only on recognised non-touch desktops with a fine pointer and hover. Other devices default to the local simulator. The desktop panel and manual prompt link are hidden by default. Eligibility is checked before fetching the public prompt and again before launch. This avoids accidental prompt display on detected mobile devices, not deliberate access to public source files. ChatGPT Sites is separate and is not linked here.
+The independent ChatGPT Sites project and the private Agent Skill are outside this repository's execution path. The earlier public launcher and its prompt are removed from the current revision, not the Git history. This does not constitute a confidentiality guarantee for previously published content.

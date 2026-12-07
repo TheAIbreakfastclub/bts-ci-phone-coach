@@ -39,3 +39,6 @@ Thumbs.db
 *.tar.gz
 *.bak
 *.tmp
+
+# Do not republish conversational instructions
+**/practice-prompt.txt
