@@ -1,14 +1,11 @@
-# Credentials and machine-specific settings
+# Credentials
 .env
 .env.*
-!.env.example
 *.pem
 *.key
-*.p12
 secrets/
 credentials/
-
-# Non-public pedagogical material (keep outside this repository)
+# Internal materials
 **/SKILL.md
 **/skills/
 **/prompts/
@@ -20,15 +17,13 @@ credentials/
 **/answer-keys/
 **/plugin.json
 **/.codex-plugin/
-
-# Student material and practice data
+# Student records
 **/student-data/
 **/transcripts/
 **/recordings/
 **/feedback-exports/
 **/logs/
-
-# Dependencies and generated files
+# Local and generated files
 node_modules/
 dist/
 build/
@@ -36,8 +31,6 @@ coverage/
 .cache/
 __pycache__/
 .venv/
-
-# Editors, OS, archives and backups
 .vscode/
 .idea/
 .DS_Store

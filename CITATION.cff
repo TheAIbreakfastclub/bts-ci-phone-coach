@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you refer to this educational prototype, please cite it as follows."
+title: "BTS CI Phone Coach"
+authors:
+  - family-names: Massol
+    given-names: S.
+repository-code: "https://github.com/TheAIbreakfastclub/bts-ci-phone-coach"
+type: software

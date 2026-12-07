@@ -1,0 +1,10 @@
+name: Validate public files
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  public-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/check_public.py
