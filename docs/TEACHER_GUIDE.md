@@ -1,3 +1,3 @@
 # Teacher guide
 
-Before distribution, verify access with an authorised test account, voice limits, institutional data protection requirements and the validation plan. Use fictional identities only. Ask students to submit a non-identifying practice report through the approved learning platform. Reports are formative evidence, not authenticated proof of identity or completion. Do not upload student records or internal scenarios to this repository.
+The public rules-based simulator is available without a ChatGPT account once Pages is deployed. It is a formative practice aid, not a secure test or a linguistic assessment. Check real devices, local speech support and institutional approval before distribution. The advanced AI pilot requires separate access authorisation. Students may submit a non-identifying report through the approved learning platform; this is not authenticated evidence. Do not commit student records.

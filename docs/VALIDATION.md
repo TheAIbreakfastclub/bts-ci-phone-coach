@@ -1,14 +1,5 @@
 # Validation plan
 
-Pending classroom-readiness checks:
+Automated engine cases cover contact requests, spelling, read-back, closure, follow-up status, unavailable manager, callback, transfer and generic email. CI also checks allowed paths and JavaScript syntax. These checks are not a browser or classroom validation.
 
-- External student account access and applicable age requirements.
-- Voice availability, interruptions and quota exhaustion.
-- First-call and follow-up paths, with and without manager transfer.
-- Consistency of fictional contact details and spelling.
-- No unsolicited coaching during calls; feedback once after closure.
-- Resistance to requests for private instructions.
-- Mobile layout, keyboard navigation and readable text.
-- Teacher-approved handling of formative reports.
-
-No classroom effectiveness or completed voice validation is claimed.
+Pending: verify the deployed page on desktop and phones, keyboard/screen-reader usability, local voice support and failure behaviour, realistic language coverage, report download, institutional approval and student access to the separate AI pilot. No classroom effectiveness is claimed.

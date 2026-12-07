@@ -22,11 +22,11 @@ Either situation may lead to a conversation with a sales manager. Students lead 
 
 ## How it works
 
-The public website is a bilingual entry point. The conversational prototype is implemented as a private ChatGPT Agent Skill packaged as a plugin. Its role management is instruction-based, not a deterministic execution harness.
+The public website includes an independent browser-based rules engine for free practice. It is not a language model. Optional speech recognition is enabled only when the browser reports an installed local English pack; optional synthesis selects local English voices. The conversational prototype is implemented as a private ChatGPT Agent Skill packaged as a plugin. Its role management is instruction-based, not a deterministic execution harness.
 
 ## Access and status
 
-**Educational prototype — pilot phase.** The plugin is currently private. External student access, free-account voice availability and institutional approval remain to be verified. The website does not unlock private plugin permissions.
+**Educational prototype — pilot phase.** Browser practice requires no account. The separate AI plugin is currently private. External student access, free-account voice availability and institutional approval remain to be verified. The website does not unlock private plugin permissions.
 
 - [Student website (planned GitHub Pages deployment)](https://theaibreakfastclub.github.io/bts-ci-phone-coach/)
 - [Teacher guide](docs/TEACHER_GUIDE.md)
@@ -35,7 +35,7 @@ The public website is a bilingual entry point. The conversational prototype is i
 
 ## Repository
 
-This repository contains the public interface, visual identity and public documentation only. Internal simulation instructions, detailed cases and objection banks are not distributed here.
+This repository contains the public interface, a separate rules-based practice engine, visual identity and public documentation. The public practice rules are inspectable and are not an examination answer key. Internal simulation instructions, detailed cases and objection banks are not distributed here.
 
 ## Authorship
 

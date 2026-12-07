@@ -2,10 +2,8 @@
 
 [English](README.md)
 
-Prototype pédagogique destiné aux étudiants de première année de BTS Commerce International (B1–B2) préparant un stage de neuf à dix semaines à l'étranger.
+Prototype pédagogique B1–B2 pour les étudiants de BTS Commerce International. Deux scénarios d'entraînement à un appel professionnel.
 
-Deux situations sont proposées : premier appel et relance de candidature. L'étudiant conduit l'échange avec une réceptionniste, puis éventuellement un manager. Le retour formatif intervient après l'appel.
-
-La vitrine est publique, mais le plugin ChatGPT reste privé. L'accès étudiant externe, la voix sur compte gratuit et le cadre institutionnel restent à valider.
+La page propose un simulateur à règles autonome, gratuit et sans compte. La voix locale est facultative et dépend du navigateur. Le plugin IA avancé reste privé. Le moteur web public est distinct du skill et ses règles sont consultables. Le bilan indicatif peut être téléchargé ; il ne constitue pas une preuve authentifiée.
 
 S. Massol · Business English · BTS CI
