@@ -1,5 +1,11 @@
 # Changelog
 
+## Mobile-safe launch
+
+- Default to independent local practice on mobile, touch and unknown devices.
+- Desktop-only ChatGPT prompt transfer; guard before fetch and on launch.
+- Preserve the public prompt and private skill separation; no claim of secrecy.
+
 ## Experimental direct launch
 
 - Try prefilled ChatGPT composer via encoded q parameter; preserve clipboard and manual fallback.

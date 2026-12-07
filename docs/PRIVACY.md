@@ -1,3 +1,5 @@
 # Privacy and limitations
 
 The main page fetches its own public practice instructions and copies them to the clipboard upon user action. It opens ChatGPT with the public prompt in the URL query string (which may be retained in browser history or service logs), but does not automatically submit a chat message. No student information is included in that URL. ChatGPT has separate terms, account and usage requirements, and data-processing settings. Do not enter real names, CVs or contact details. Institutional approval, age requirements and data protection checks remain necessary. The local rules-based alternative stores state in memory and downloads reports on request, with no remote speech fallback; browser behaviour remains to be verified. No analytics or student-record collection is included in the website.
+
+The launcher does not request the prompt or open ChatGPT on devices routed to local practice. The prompt file remains publicly accessible. Device capability checks take place locally and are not logged by the application.

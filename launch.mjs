@@ -1,7 +1,24 @@
+import {desktopEligible} from './device.mjs';
+
+function eligible() {
+  return desktopEligible({
+    userAgent: navigator.userAgent,
+    mobile: navigator.userAgentData?.mobile,
+    maxTouchPoints: navigator.maxTouchPoints,
+    finePointer: window.matchMedia('(pointer: fine) and (hover: hover)').matches
+  });
+}
+function showLocal() {
+  document.querySelectorAll('[data-desktop]').forEach(node => { node.hidden = true; });
+  document.querySelectorAll('[data-local]').forEach(node => { node.hidden = false; });
+}
 const button = document.getElementById('launch');
 const status = document.getElementById('launch-status');
 let instructions = '';
 async function prepare() {
+  if (!eligible()) return showLocal();
+  document.querySelectorAll('[data-desktop]').forEach(node => { node.hidden = false; });
+  document.querySelectorAll('[data-local]').forEach(node => { node.hidden = true; });
   try {
     const response = await fetch('./practice-prompt.txt', {cache:'no-cache'});
     if (!response.ok) throw new Error('Instructions unavailable');
@@ -26,6 +43,7 @@ function legacyCopy(text) {
   finally { field.remove(); button.focus(); }
 }
 button.addEventListener('click', () => {
+  if (!eligible()) { instructions = ''; showLocal(); return; }
   if (!instructions) return;
   let copy;
   try {
