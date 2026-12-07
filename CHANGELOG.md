@@ -1,5 +1,11 @@
 # Changelog
 
+## Direct practice navigation
+
+- Main CTA opens a dedicated scenario page rather than scrolling within the landing page.
+- Single classic-script bundle with explicit readiness status and initially disabled scenario buttons.
+- Automated simulated DOM smoke test for both calls and feedback. Real-device checks pending.
+
 ## Unified local practice
 
 - Use the independent rules-based simulator on all devices.

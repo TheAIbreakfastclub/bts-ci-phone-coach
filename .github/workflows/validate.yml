@@ -10,3 +10,5 @@ jobs:
       - run: python3 tests/check_public.py
       - run: node --check app.mjs
       - run: node tests/engine.test.mjs
+      - run: node --check practice.js
+      - run: node tests/ui.test.mjs
